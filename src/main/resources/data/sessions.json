@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "title": "Дюна: Часть вторая",
+    "genre": "Научная фантастика",
+    "hallNumber": 1,
+    "startAt": "2026-06-02T19:00:00",
+    "durationMinutes": 166,
+    "ageRating": "12+",
+    "ticketPrice": 450.00,
+    "seatsTotal": 80,
+    "seatsAvailable": 56,
+    "status": "ON_SALE"
+  },
+  {
+    "id": 2,
+    "title": "Головоломка 2",
+    "genre": "Анимация",
+    "hallNumber": 3,
+    "startAt": "2026-06-03T14:30:00",
+    "durationMinutes": 96,
+    "ageRating": "6+",
+    "ticketPrice": 320.00,
+    "seatsTotal": 74,
+    "seatsAvailable": 74,
+    "status": "COMING_SOON"
+  },
+  {
+    "id": 3,
+    "title": "Бэтмен",
+    "genre": "Боевик",
+    "hallNumber": 2,
+    "startAt": "2026-06-01T21:10:00",
+    "durationMinutes": 176,
+    "ageRating": "16+",
+    "ticketPrice": 500.00,
+    "seatsTotal": 70,
+    "seatsAvailable": 31,
+    "status": "ON_SALE"
+  },
+  {
+    "id": 4,
+    "title": "Интерстеллар",
+    "genre": "Драма",
+    "hallNumber": 4,
+    "startAt": "2026-05-15T18:45:00",
+    "durationMinutes": 169,
+    "ageRating": "12+",
+    "ticketPrice": 390.00,
+    "seatsTotal": 65,
+    "seatsAvailable": 0,
+    "status": "ARCHIVED"
+  },
+  {
+    "id": 5,
+    "title": "Человек-паук: Паутина вселенных",
+    "genre": "Анимация",
+    "hallNumber": 1,
+    "startAt": "2026-06-06T16:20:00",
+    "durationMinutes": 140,
+    "ageRating": "12+",
+    "ticketPrice": 410.00,
+    "seatsTotal": 60,
+    "seatsAvailable": 22,
+    "status": "ON_SALE"
+  },
+  {
+    "id": 6,
+    "title": "Зелёный слоник",
+    "genre": "Драма",
+    "hallNumber": 6,
+    "startAt": "2026-06-08T22:10:00",
+    "durationMinutes": 90,
+    "ageRating": "18+",
+    "ticketPrice": 380.00,
+    "seatsTotal": 50,
+    "seatsAvailable": 50,
+    "status": "COMING_SOON"
+  }
+]
